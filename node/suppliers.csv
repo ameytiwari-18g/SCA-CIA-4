@@ -1,9 +1,0 @@
-supplier_id,country,route,grade,premium_usd_bbl,freight_usd_bbl,lead_time_days,on_time_pct,quality_reject_pct,geo_risk_score,max_kt_per_order
-SUP01,Iraq,Hormuz,Medium sour,-1.5,2.1,9,86,1.8,70,400
-SUP02,Saudi Arabia,Hormuz,Medium sour,1.2,2.0,8,93,0.6,65,450
-SUP03,UAE,Fujairah bypass,Light sour,1.8,1.9,7,92,0.7,40,200
-SUP04,Russia,Suez/Red Sea,Medium sour,-4.0,4.8,28,81,1.5,60,500
-SUP05,USA,Cape,Light sweet,2.5,5.2,42,90,0.5,20,300
-SUP06,Nigeria,Cape,Light sweet,2.0,3.6,24,84,1.2,35,250
-SUP07,Brazil,Cape,Medium sweet,0.8,4.1,32,88,0.9,18,220
-SUP08,Kuwait,Hormuz,Medium sour,0.3,2.0,9,91,0.8,68,250
