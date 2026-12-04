@@ -1,5 +1,0 @@
-run_time,as_of_date,blocked_routes,at_risk,decision_source
-2026-12-04T07:53:58,2026-12-03,Hormuz,3,Ollama llama3.2:3b
-2026-12-04T09:59:00,2026-12-03,Suez/Red Sea,3,Ollama llama3.2:3b
-2026-12-04T10:08:00,2026-12-03,Fujairah bypass,3,Ollama llama3.2:3b
-2026-12-04T11:37:35,2026-12-03,Suez/Red Sea,3,Ollama llama3.2:3b
